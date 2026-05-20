@@ -393,7 +393,7 @@ Parâmetros a definir no `vsftpd.conf`:
 ```
 listen=YES
 listen_ipv6=NO
-anonymous_enable=NO
+anonymous_enable=YES
 local_enable=YES
 write_enable=YES
 anon_upload_enable=YES
