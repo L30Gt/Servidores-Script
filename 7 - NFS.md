@@ -21,6 +21,12 @@ network:
 ```
 
 ```bash
+netplan apply
+apt-get install nfs-kernel-server -y
+systemctl status nfs-kernel-server
+```
+
+```bash
 mkdir -p /srv/nfs/vendas
 mkdir -p /srv/nfs/compras
 mkdir -p /srv/nfs/marketing
