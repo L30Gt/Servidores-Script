@@ -1,4 +1,11 @@
 # Configurações Ubuntu Server — Serviços e Servidores de Rede
+
+- Não use os IPs mencionados aqui, veja os IPs da prova
+- Verifique o modo de rede do VirtualBox:
+  - Precisa instalar pacote: Use modo Bridge
+  - Precisa configurar: use rede Interna (com exceção do exercicio do apache e FileZilla)
+- 
+
 ---
 
 ## Tema 1 — Endereçamento IP Estático

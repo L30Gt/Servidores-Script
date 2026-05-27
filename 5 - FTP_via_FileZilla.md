@@ -27,22 +27,6 @@ systemctl start vsftpd
 systemctl status vsftpd
 ```
 
-IP estático (Rede Interna):
-
-```yaml
-network:
-  version: 2
-  ethernets:
-    enp0s3:
-      dhcp4: false
-      #dhcp-identifier: mac
-      addresses: [172.22.8.50/24]
-```
-
-```bash
-netplan apply
-```
-
 Editar vsftpd.conf:
 
 ```bash
